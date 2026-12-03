@@ -31,20 +31,32 @@ void double_value() {
     (void)doubled;
 }
 
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
 extern "C" int quiet_marble();
-extern "C" void swift_marble();
-extern "C" void placid_crescent();
-extern "C" void vivid_grove();
-extern "C" void cedar_spruce();
+extern "C" void serene_harbor();
+extern "C" void silver_kite();
+extern "C" void placid_signal();
 
 int main() {
     factorial_sum();
     pick_max();
     divisor_count();
     double_value();
-    swift_marble();
-    placid_crescent();
-    vivid_grove();
-    cedar_spruce();
+    cube_value();
+    is_even();
+    serene_harbor();
+    silver_kite();
+    placid_signal();
     return quiet_marble();
 }
