@@ -8,14 +8,6 @@ void factorial_sum() {
     (void)acc;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void divisor_count() {
     int n = 36;
     int count = 0;
@@ -44,19 +36,18 @@ void is_even() {
 }
 
 extern "C" int quiet_marble();
-extern "C" void serene_harbor();
-extern "C" void silver_kite();
-extern "C" void placid_signal();
+extern "C" void silver_meadow();
+extern "C" void frost_willow();
+extern "C" void still_crescent();
 
 int main() {
     factorial_sum();
-    pick_max();
     divisor_count();
     double_value();
     cube_value();
     is_even();
-    serene_harbor();
-    silver_kite();
-    placid_signal();
+    silver_meadow();
+    frost_willow();
+    still_crescent();
     return quiet_marble();
 }
